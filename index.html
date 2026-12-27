@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Text Editor</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css">
+</head>
+<body>
+  <h1>Text Editor</h1>
+  <br>
+  <div class="btn-container">
+    <button id="bold" onclick="bold()">Bold</button>
+    <button id="Italic" onclick="italic()">Italic</button>
+    <button id="left" onclick="left()"><i class="fas fa-align-left"></i></button>
+    <button id="center" onclick="center()"><i class="fas fa-align-center"></i></button>
+    <button id="right" onclick="right()"><i class="fas fa-align-right"></i></button>
+    <button id="uppercase" onclick="uppercase()">Uppercase</button>
+    <button id="lowercase" onclick="lowercase()">Lowercase</button>
+    <button id="capitalize" onclick="capitalize()">Capitalize</button>
+    <button id="cleartext" onclick="clearText()">Clear Text</button>
+  </div>
+  <br>
+  <textarea rows="20" id="textarea" placeholder="Type your text here...."></textarea>
+  <script src="script.js"></script>
+</body>
+</html>

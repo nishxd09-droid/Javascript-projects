@@ -1,0 +1,47 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body{
+  height:100%;
+  font-family: sans-serif;
+  display:flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: #2f2f2f;
+  color: #ffff;
+}
+
+.btn-container{
+  height: 50px;
+  width: full;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  padding: 10px;
+  border-radius: 5px;
+}
+
+button{
+  padding: 10px;
+  font-weight: bold;
+  border-radius: 5px;
+  border: none;
+}
+
+#textarea{
+  width: 640px;
+  height: full;
+  resize: none;
+  font-size: 20px;
+  outline: none;
+  padding: 10px;
+}
+
+h1{
+  font-size: 70px;
+}
