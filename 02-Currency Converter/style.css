@@ -1,0 +1,30 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body{
+  height:100%;
+  font-family: sans-serif;
+  background: #2f2f2f;
+  color: #ffff;
+}
+
+#container{
+  height:full;
+  width:40rem;
+  border-radius: 10px;
+  margin-top: 30px;
+}
+
+#inputnum{
+  width: 608px;
+  border-radius: 6px;
+  border: none;
+}
+
+h1{
+  font-size: 50px;
+  font-weight: bold;
+}
